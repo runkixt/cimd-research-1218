@@ -1,0 +1,15 @@
+{
+ "client_id": "https://cdn.jsdelivr.net/gh/runkixt/cimd-research-1218@main/cimd.json",
+ "client_name": "BolhaSec CIMD Research Client",
+ "redirect_uris": [
+  "https://76993b0435b64b.app.lhr.life/callback"
+ ],
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "scope": "mcp"
+}
